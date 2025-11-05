@@ -1,0 +1,28 @@
+{
+  "name": "oauth2-for-electron",
+  "version": "1.0.3",
+  "description": "OAuth2 utitlity for electron",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zicsus/oauth2-for-electron.git"
+  },
+  "keywords": [
+    "oauth2-for-electron",
+    "electron",
+    "oauth",
+    "oauth2"
+  ],
+  "author": "Himanshu Mishra",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/zicsus/oauth2-for-electron/issues"
+  },
+  "homepage": "https://github.com/zicsus/oauth2-for-electron#readme",
+  "dependencies": {
+    "request": "^2.88.0"
+  }
+}
